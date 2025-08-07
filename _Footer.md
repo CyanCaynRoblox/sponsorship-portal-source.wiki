@@ -1,1 +1,1 @@
-so yeah
+so yeah when the site is finished I will publish it and put the link here
